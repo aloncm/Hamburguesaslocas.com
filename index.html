@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamburguesas Locas - Menú</title>
+    <meta name="description" content="Menú de Hamburguesas Locas. Crudo. Atrevido. Legendario.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700;1,900&family=Inter:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">HAMBURGUESAS LOCAS</div>
+        <div class="header-contact">
+            <svg class="location-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>AV. STA. LUCIA 975, 01430 CDMX</span>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-subtitle">EATERY INDUSTRIAL</div>
+            <h1 class="hero-title">CRUDO. ATREVIDO.<br><span class="highlight">LEGENDARIO.</span></h1>
+            <div class="hero-buttons">
+                <a href="#hamburguesas" class="btn btn-primary">VER MENÚ</a>
+                <a href="#historia" class="btn btn-secondary">NUESTRA HISTORIA</a>
+            </div>
+        </div>
+        <div class="hero-image-overlay"></div>
+    </section>
+
+    <section id="historia" class="history-section">
+        <div class="history-content">
+            <h2>NUESTRA HISTORIA</h2>
+            <p>Todo comenzó en 2012 en un pequeño garaje con una parrilla usada y una pasión inquebrantable por la
+                carne. Nos cansamos de las hamburguesas perfectas, plásticas y sin alma. Queríamos algo <strong>crudo,
+                    atrevido y legendario</strong>.</p>
+            <p>Experimentamos con diferentes cortes de carne, horneamos nuestro propio pan brioche y creamos salsas
+                secretas que hoy son la firma de la casa. Así nacieron las <strong>Hamburguesas Locas</strong>: un
+                tributo a la comida auténtica, sin pretensiones, hecha con ingredientes de primer nivel para satisfacer
+                los antojos más salvajes.</p>
+        </div>
+    </section>
+
+    <main class="menu-container" id="hamburguesas">
+        <div class="section-header">
+            <h2>HAMBURGUESAS</h2>
+            <span class="section-subtitle">SECCIÓN 01 / CARNE PRIME SELECCIONADA</span>
+        </div>
+
+        <div class="burger-grid">
+            <!-- Classic Club -->
+            <div class="burger-card">
+                <div class="burger-image-container">
+                    <img src="assets/classic-burger.png" alt="Classic Club">
+                    <div class="price-tag">$185</div>
+                </div>
+                <h3 class="burger-title">CLASSIC CLUB</h3>
+                <p class="burger-desc">Doble carne prime, cheddar añejo, salsa club, pepinillos y pan brioche con
+                    mantequilla.</p>
+                <div class="burger-tags">
+                    <span class="tag">CARNE PREMIUM</span>
+                    <span class="tag">SALSA DE LA CASA</span>
+                </div>
+            </div>
+
+            <!-- Bacon Beast -->
+            <div class="burger-card">
+                <div class="burger-image-container">
+                    <img src="assets/bacon-burger.png" alt="Bacon Beast">
+                    <div class="price-tag">$210</div>
+                </div>
+                <h3 class="burger-title">BACON BEAST</h3>
+                <p class="burger-desc">Triple tocino ahumado, glaseado de bourbon, cebollas crujientes y queso jack.</p>
+                <div class="burger-tags">
+                    <span class="tag">EXTRA TOCINO</span>
+                    <span class="tag">PICANTE</span>
+                </div>
+            </div>
+
+            <!-- Veggie Vibe -->
+            <div class="burger-card">
+                <div class="burger-image-container">
+                    <img src="assets/veggie-burger.png" alt="Veggie Vibe">
+                    <div class="price-tag">$175</div>
+                </div>
+                <h3 class="burger-title">VEGGIE VIBE</h3>
+                <p class="burger-desc">Medallón de semillas horneado y quinoa, aguacate machacado, brotes y alioli de
+                    hierbas.</p>
+                <div class="burger-tags">
+                    <span class="tag">OPCIÓN VEGANA</span>
+                    <span class="tag">ORGÁNICO</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="sides-drinks-container">
+        <div class="half-section" id="acompanamientos">
+            <h2 class="list-title">LOS COMPLEMENTOS <span class="title-icon">🍟</span></h2>
+
+            <div class="list-item">
+                <div class="list-item-header">
+                    <h4>PAPAS INDUSTRIALES</h4>
+                    <span class="list-price">$85</span>
+                </div>
+                <p>Doble fritura, sal de mar, romero.</p>
+            </div>
+
+            <div class="list-item">
+                <div class="list-item-header">
+                    <h4>AROS DE CEBOLLA NEÓN</h4>
+                    <span class="list-price">$95</span>
+                </div>
+                <p>Rebozado de cerveza artesanal, dip picante.</p>
+            </div>
+
+            <div class="list-item">
+                <div class="list-item-header">
+                    <h4>COLESLAW COLINA</h4>
+                    <span class="list-price">$55</span>
+                </div>
+                <p>Repollo morado, manzana verde, lima.</p>
+            </div>
+        </div>
+
+        <div class="half-section" id="bebidas">
+            <h2 class="list-title">BEBIDAS <span class="title-icon">🍺</span></h2>
+
+            <div class="list-item">
+                <div class="list-item-header">
+                    <h4>SELECCIÓN DE CERVEZA ARTESANAL</h4>
+                    <span class="list-price">$110</span>
+                </div>
+                <p>IPAs y Lagers mexicanas locales.</p>
+            </div>
+
+            <div class="list-item">
+                <div class="list-item-header">
+                    <h4>MALTEADAS LOCAS</h4>
+                    <span class="list-price">$95</span>
+                </div>
+                <p>Vainilla, Choco-Oscura o Caramelo Salado.</p>
+            </div>
+
+            <div class="list-item">
+                <div class="list-item-header">
+                    <h4>REFRESCOS DE AUTOR</h4>
+                    <span class="list-price">$45</span>
+                </div>
+                <p>Azúcar natural, sabores botánicos exóticos.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h2>ENCUENTRA LAS LOCAS</h2>
+
+                <div class="info-block">
+                    <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <div>
+                        <strong>AV. STA. LUCIA 975</strong>
+                        <p>Colina del Sur, Álvaro Obregón<br>01430 Ciudad de México, CDMX</p>
+                    </div>
+                </div>
+
+                <div class="info-block">
+                    <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <div>
+                        <strong>HORARIOS</strong>
+                        <p>Mar - Dom: 13:00 - 02:00<br>Lunes: Cerrado</p>
+                    </div>
+                </div>
+
+                <a href="https://www.google.com/maps/dir//Av.+Sta.+LUC%C3%8DA+975,+Colina+del+Sur,+%C3%81lvaro+Obreg%C3%B3n,+01430+Ciudad+de+M%C3%A9xico,+CDMX"
+                    target="_blank" class="btn btn-block btn-white">CÓMO LLEGAR</a>
+            </div>
+
+            <div class="footer-map">
+                <iframe
+                    src="https://maps.google.com/maps?q=Av.%20Sta.%20Lucia%20975%2C%20Alvaro%20Obregon%2C%20CDMX&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="100%" style="border:0; position: absolute; top: 0; left: 0;" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="logo logo-small">HAMBURGUESAS LOCAS</div>
+            <div class="copyright">
+                © 2026 HAMBURGUESAS LOCAS - INDUSTRIAL EATERY SHOP
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
